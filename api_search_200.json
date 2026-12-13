@@ -1,0 +1,16 @@
+{
+  "content": {
+    "data": {
+      "t": 1795842187090,
+      "codeContent": "https://passport.goofish.com/qrcodeCheck.htm?lgToken=12adeaa504d2b1bd31ae05ed6d6d985b7_0000000&_from=havana",
+      "ck": "1003770476a70f40b2027557237b4eb2",
+      "resultCode": 100,
+      "iframeRedirect": true,
+      "iframeRedirectUrl": "https://h5api.m.goofish.com:443/h5/mtop.taobao.idlemtopsearch.pc.search/1.0/_____tmd_____/page/mtoph5_close_iframe_page?rand=S3WxGHAgAt756EpznwfNzJq2AFA2qBNla3j6EINUS8We9dazM_iKElp8DwVSHZUevpC41Bx7RzivXIj9RnZgdg&uuid=374bf226e7064026285f39fcdd03f037&_lgt_=374bf226e7064026285f39fcdd03f037___305220___a6cc60740d89ad7fc2fd341c4a236363___837b211a0c5c4d0311617da5fff37e257cad377890b4c45ccdf2cb0fd662949d2ea97725ac1940aadb1691e800f56be539423632dff1a58b7b2648b36c479df8d6435d851cfa1fa673203017f6677d2017e04e485de7c5930634f52ba1cf0b251706a746466e3fb2d55455832083f1cad789717ff605a3cc99b93b07dbd2d1fa0c2d1402b232a71822e942191cf993ba1ebb8acd864c9da3b9876379e0d5b8e835e41b40a98421875b801161b67efe2f8b1c57c1a5c223d7d47ec59aadc945d0b5ab7e2e75bbca30d53bdf49bc88e520ecabdb66e694d2398a8888623a8ee07ed494ca16fad614df26a13f528a2c7a889ecfa26f441571ef212c35a64e4d3f7bbb35dc6164f45c4bfe7753244d6504fd66668d195efbf52aadc3cb023f34e3af3bf78f8585407ca05c1ee10ec0b65726d9e7b85a2f1769c7b00ca1c17aebb25b065f19e270edb021a3db6530e3a5bff158e93f65187792c4a9bf3d6d27e19196a8dd6bbac7f55fc3e2e9cb50d023a600b239ce59eb9c3b119a3aad7871959b14",
+      "processFinished": true
+    },
+    "status": 0,
+    "success": true
+  },
+  "hasError": false
+}
